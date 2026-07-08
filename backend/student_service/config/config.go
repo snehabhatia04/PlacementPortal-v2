@@ -14,7 +14,7 @@ import (
 type Config struct {
 	Port         string
 	DB_URL       string
-	JwtSecretKey string // 🔥 Added here
+	JwtSecretKey string // Added here
 }
 
 // LoadConfig loads configuration from environment variables

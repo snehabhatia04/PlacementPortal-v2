@@ -56,8 +56,6 @@ CREATE TABLE student_placements (
     FOREIGN KEY (reg_no) REFERENCES student(reg_no) ON DELETE CASCADE
 );
 
--- Optional: Remove duplicate data from company_student.department if no longer needed, or normalize session-wise data there too if necessary
-
 -- Clean indexes if any on admin
 DROP INDEX IF EXISTS admin_email_key;
 
